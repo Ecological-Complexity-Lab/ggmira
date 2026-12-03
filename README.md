@@ -2,9 +2,10 @@
 
 <!-- badges: start -->
 
-[![](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable) 
-[![Project Status: Active - The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active) 
-![](https://img.shields.io/badge/version-1.0.1-blue.svg) 
+[![lifestage:stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable) 
+[![Project Status: Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active) 
+![version num](https://img.shields.io/badge/version-1.0.1-blue.svg)
+[![r-universe](https://ecological-complexity-lab.r-universe.dev/badges/ggmira)](https://ecological-complexity-lab.r-universe.dev/ggmira)
 
 
 <!-- badges: end -->
@@ -29,12 +30,14 @@ connection: MiRA loads its drawing libraries and map tiles from the web.
 
 ## Installation
 
-ggmira is not on CRAN yet. Install the development version from GitHub:
+You can install ggmira from r-universe, using this code:
 
 ```r
 install.packages("emln")
-# install.packages("remotes")
-remotes::install_github("Ecological-Complexity-Lab/ggmira")
+install.packages("ggmira", repos = c(
+  "https://ecological-complexity-lab.r-universe.dev/",
+  "https://cloud.r-project.org/"
+))
 ```
 
 ## Usage

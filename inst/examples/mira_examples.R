@@ -5,7 +5,9 @@
 # Run the examples one at a time; each opens in the browser.
 # When done: httpuv::stopAllServers()
 
-# Install:   remotes::install_github("Ecological-Complexity-Lab/ggmira")
+# Install:   install.packages("ggmira", repos = c(
+#              "https://ecological-complexity-lab.r-universe.dev/",
+#              "https://cloud.r-project.org/"))
 # Help:      ?ggmira (the functions by group), ?mira_node, ?mira_scales, ...
 # Plots need an internet connection (MiRA loads its drawing libraries and
 # map tiles from the web).
