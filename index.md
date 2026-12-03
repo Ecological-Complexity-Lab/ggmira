@@ -21,13 +21,15 @@ connection: MiRA loads its drawing libraries and map tiles from the web.
 
 ## Installation
 
-ggmira is not on CRAN yet. Install the development version from GitHub:
+You can install ggmira from r-universe, using this code:
 
 ``` r
 
 install.packages("emln")
-# install.packages("remotes")
-remotes::install_github("Ecological-Complexity-Lab/ggmira")
+install.packages("ggmira", repos = c(
+  "https://ecological-complexity-lab.r-universe.dev/",
+  "https://cloud.r-project.org/"
+))
 ```
 
 ## Usage
