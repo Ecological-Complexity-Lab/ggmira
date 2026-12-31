@@ -1,5 +1,9 @@
 # ggmira (development version)
 
+* Bundles [MiRA 1.2.2](https://github.com/Ecological-Complexity-Lab/MiRA/releases/tag/v1.2.2).
+* MiRA's Dashboard counts each physical node once. In networks whose data
+  list a node once per layer, it counted the node once per layer, and the
+  node presence matrix repeated it.
 * MiRA's Feedback dialog has a *Send us an email* button next to *Open on
   GitHub*: it shows the address, subject and message to copy into a new
   email, so no GitHub account is needed.
