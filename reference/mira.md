@@ -168,11 +168,6 @@ open a network with MiRA's defaults and no components.
 
 ``` r
 library(emln)
-#> 
-#> Attaching package: ‘emln’
-#> The following object is masked from ‘package:ggmira’:
-#> 
-#>     plot_multilayer
 net <- load_emln(17) # 4 layers; bird and plant nodes
 #> Creating state node map
 #> Creating extended link list with node IDs

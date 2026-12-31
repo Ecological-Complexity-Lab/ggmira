@@ -155,9 +155,8 @@ close R to stop it. The JSON data is kept in memory and never written to
 disk. MiRA loads its drawing libraries and map tiles from the web, so
 the plot needs an internet connection.
 
-`plot_multilayer()` replaces
-[`emln::plot_multilayer()`](https://rdrr.io/pkg/emln/man/plot_multilayer.html):
-the same arguments and behavior, plus `viewer`.
+`plot_multilayer()` replaces `emln::plot_multilayer()`: the same
+arguments and behavior, plus `viewer`.
 
 ## Note
 
